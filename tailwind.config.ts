@@ -9,8 +9,18 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        primary: {
+          DEFAULT: "#1e3a5f",
+          light: "#2b5284",
+          dark: "#12253f",
+        },
+        accent: {
+          DEFAULT: "#f97316",
+          light: "#fb923c",
+          dark: "#ea580c",
+        },
+        customBg: "#f8fafc",
+        customFg: "#0f172a",
       },
     },
   },
